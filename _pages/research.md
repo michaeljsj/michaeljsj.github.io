@@ -15,7 +15,7 @@ I am currently a post doc at ETH Zurich working on a [SNSF funded project](https
 
 ### Breaking into the Public Sphere: How Protest Tactics Shape Media Visibility
 
-Forthcoming at *British Journal of Political Science*  
+Published in [*British Journal of Political Science*](https://www.cambridge.org/core/journals/british-journal-of-political-science/article/breaking-into-the-public-sphere-how-protest-tactics-shape-media-visibility/A80E5892CDE2B333497D0B101D90EF7D)
 <details>
 <summary> Abstract </summary>
 
