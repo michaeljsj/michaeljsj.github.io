@@ -10,7 +10,7 @@ author_profile: true
 
 This dataset records 1,740 events organized or participated in by a collection of 85 environmental and economic protest groups, active in the UK between 2010 and 2020. The dataset is constructed from the groups' own tweets as part of a computer-assisted pipeline. Event attributes (strike, disruption, violence, public invitation, location, etc.) were hand-coded in line with the codebook provided. Events were then linked to news articles to measure the quantity of coverage received across 14 national news outlets in the UK. Full details on the construction of the dataset are provided in the publication:
 
-> Jacobs, Michael, "Breaking into the Public Sphere: How Protest Tactics Shape Media Visibility". *British Journal of Political Science*, forthcoming
+> Jacobs M. Breaking into the Public Sphere: How Protest Tactics Shape Media Visibility. *British Journal of Political Science*. 2026;56:e64. [doi:10.1017/S0007123426101860](doi:10.1017/S0007123426101860)
 
 Replication files for that publication can be found at:
 
