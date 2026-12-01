@@ -36,7 +36,7 @@ To attract attention, protesters sometimes resort to the use of disruptive or ev
 
 ### Do Protests Shift Public Discourse in Activists’ Preferred Direction? Evidence from a Decade of UK Environmental Protests
 
-Under review at *American Journal of Political Science*  
+Revise and Resubmit at *American Journal of Political Science*  
 <details>
 <summary> Abstract </summary>
 
